@@ -1,0 +1,106 @@
+:root {
+    --blue: #2b6cb0;      /* calm, focused */
+    --green: #2f855a;     /* balanced, steady */
+    --bg: #eef4f8;        /* soft cool background */
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #4b5563;
+    --line: #dbe7f1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    padding: 50px 16px;
+    color: var(--text);
+}
+
+.persona-card {
+    background: var(--card);
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    max-width: 720px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid var(--line);
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(47, 133, 90, 0.25); /* soft green ring */
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: var(--blue);
+    margin: 10px 0 6px;
+    font-size: 1.9rem;
+}
+
+h2 {
+    color: var(--muted);
+    font-weight: 600;
+    margin: 0 0 16px;
+    font-size: 1.05rem;
+}
+
+.bio {
+    line-height: 1.55;
+    color: var(--text);
+    background: rgba(43, 108, 176, 0.06); /* subtle blue tint */
+    padding: 14px 14px;
+    border-radius: 10px;
+    margin: 0 auto 18px;
+    text-align: left;
+}
+
+.details {
+    display: flex;
+    gap: 18px;
+    text-align: left;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.column {
+    flex: 1;
+    min-width: 260px;
+    background: rgba(47, 133, 90, 0.05); /* subtle green tint */
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(47, 133, 90, 0.15);
+}
+
+h3 {
+    color: var(--green);
+    margin: 0 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid rgba(47, 133, 90, 0.25);
+    font-size: 1.1rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.vibe {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
